@@ -1,21 +1,21 @@
 # GLAMAX — AI-Powered Virtual Try-On Platform
 
-A B.Tech Artificial Intelligence & Machine Learning major project exploring virtual garment visualization using Computer Vision and Generative AI.
+An AI-powered virtual try-on project that explores how Computer Vision and Generative AI can help users preview garments on a person image.
+
+## 🎬 Watch the project demo
+
+**[▶️ Click here to watch the GLAMAX application demo](demo/GLAMAX-demo.mp4)**
+
+The video walkthrough showcases the application interface, input preparation, masked-person output, and generated virtual try-on result.
 
 **Project portfolio by:** Deepanshu Garkoti  
 **Role:** Computer Vision Specialist — Perception & Processing Lead  
 **Institute:** Dr. A.P.J. Abdul Kalam Institute of Technology, Tanakpur  
 **Project period:** January–June 2026
 
-## Project demo
-
-[▶ Watch the GLAMAX demo video](demo/GLAMAX-demo.mp4)
-
-The screen recording demonstrates the application workflow. The video file is stored in the `demo/` folder.
-
 ## Overview
 
-GLAMAX aims to help users preview garments on their own images. The project workflow described in the academic report combines person and garment inputs, pose estimation, semantic clothing-region processing, and a diffusion-based virtual try-on pipeline to generate a visual result.
+GLAMAX aims to help users preview garments on their own images. The project workflow brings together person and garment inputs, pose estimation, clothing-region processing, and a diffusion-based virtual try-on pipeline to generate a visual result.
 
 ## Application walkthrough
 
@@ -77,9 +77,9 @@ This was a collaborative academic project. This repository is my individual port
 - `screenshots/` — ordered application screenshots
 - `demo/` — screen-recording demo
 
-## Source-code availability
+## Repository note
 
-The original application source code is not included in this repository at present. This repository currently serves as project documentation and a visual portfolio entry, not as a runnable code release.
+This repository is a visual project showcase with an application demo, ordered screenshots, and project documentation. The original application source code is not included, so this is not currently a runnable code release.
 
 ---
 
