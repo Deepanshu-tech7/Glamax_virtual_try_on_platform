@@ -21,17 +21,17 @@ The starting interface for providing the person image and garment input before p
 
 ![GLAMAX input interface](screenshots/01-input-interface.png)
 
-### 2. Masked person output
+### 2. Try-on inputs
 
-The prepared person image with the clothing region mask, used as an intermediate input for the try-on workflow.
+The person image and selected garment are shown together before generation. This step brings the required inputs together for the virtual try-on process.
 
-![Masked person output](screenshots/02-masked-output.png)
+![GLAMAX try-on inputs](screenshots/02-tryon-inputs.png)
 
-### 3. Try-on inputs
+### 3. Masked person output
 
-The person image, selected garment, and masked output are shown together before generation. This illustrates how the inputs are brought together for the virtual try-on step.
+The prepared person image with the clothing-region mask, used as an intermediate representation in the try-on workflow.
 
-![GLAMAX try-on inputs](screenshots/03-tryon-inputs.png)
+![Masked person output](screenshots/03-masked-output.png)
 
 ### 4. Generated virtual try-on result
 
