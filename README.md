@@ -11,6 +11,39 @@ A B.Tech Artificial Intelligence & Machine Learning major project exploring virt
 
 GLAMAX aims to help users preview garments on their own images. The project workflow described in the academic report combines person and garment inputs, pose estimation, semantic clothing-region processing, and a diffusion-based virtual try-on pipeline to generate a visual result.
 
+## Application walkthrough
+
+The screenshots below are arranged in the order of the demonstrated workflow.
+
+### 1. Input interface
+
+The starting interface for providing the person image and garment input before processing.
+
+![GLAMAX input interface](screenshots/01-input-interface.png)
+
+### 2. Masked person output
+
+The prepared person image with the clothing region mask, used as an intermediate input for the try-on workflow.
+
+![Masked person output](screenshots/02-masked-output.png)
+
+### 3. Try-on inputs
+
+The person image, selected garment, and masked output are shown together before generation. This illustrates how the inputs are brought together for the virtual try-on step.
+
+![GLAMAX try-on inputs](screenshots/03-tryon-inputs.png)
+
+### 4. Generated virtual try-on result
+
+The final preview showing the garment visualization on the person image.
+
+![Generated virtual try-on result](screenshots/04-generated-tryon.png)
+
+## Demo video
+
+A screen recording of the application is available in the [demo folder](demo/).  
+*The video will appear here once the MP4 has been uploaded to the repository.*
+
 ## Key workflow
 
 1. Upload a person image and select a garment.
@@ -36,16 +69,12 @@ I contributed as **Computer Vision Specialist — Perception & Processing Lead**
 
 This was a collaborative academic project. This repository is my individual portfolio presentation of the project; it does not claim sole authorship of the complete system.
 
-## Demo and screenshots
-
-Authentic application screenshots and the screen-recording demo will be added here once the media files are uploaded.
-
 ## Repository structure
 
 - `docs/ARCHITECTURE.md` — conceptual system workflow
 - `docs/PROJECT_NOTES.md` — project scope and publishing notes
-- `screenshots/` — authentic application screenshots
-- `demo/` — demo video or a link to the video
+- `screenshots/` — ordered application screenshots
+- `demo/` — screen-recording demo
 
 ## Source-code availability
 
