@@ -7,6 +7,12 @@ A B.Tech Artificial Intelligence & Machine Learning major project exploring virt
 **Institute:** Dr. A.P.J. Abdul Kalam Institute of Technology, Tanakpur  
 **Project period:** January–June 2026
 
+## Project demo
+
+[▶ Watch the GLAMAX demo video](demo/GLAMAX-demo.mp4)
+
+The screen recording demonstrates the application workflow. The video file is stored in the `demo/` folder.
+
 ## Overview
 
 GLAMAX aims to help users preview garments on their own images. The project workflow described in the academic report combines person and garment inputs, pose estimation, semantic clothing-region processing, and a diffusion-based virtual try-on pipeline to generate a visual result.
@@ -38,11 +44,6 @@ The prepared person image with the clothing-region mask, used as an intermediate
 The final preview showing the garment visualization on the person image.
 
 ![Generated virtual try-on result](screenshots/04-generated-tryon.png)
-
-## Demo video
-
-A screen recording of the application is available in the [demo folder](demo/).  
-*The video will appear here once the MP4 has been uploaded to the repository.*
 
 ## Key workflow
 
@@ -79,10 +80,6 @@ This was a collaborative academic project. This repository is my individual port
 ## Source-code availability
 
 The original application source code is not included in this repository at present. This repository currently serves as project documentation and a visual portfolio entry, not as a runnable code release.
-
-## Academic report
-
-The report can be added after checking team consent and removing student IDs, signatures, contact details, and other private information.
 
 ---
 
