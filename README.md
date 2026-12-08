@@ -2,11 +2,11 @@
 
 An AI-powered virtual try-on project that explores how Computer Vision and Generative AI can help users preview garments on a person image.
 
-## 🎬 Watch the project demo
+## 🎬 Watch the full project demo
 
-**[▶️ Click here to watch the GLAMAX application demo](demo/GLAMAX-demo.mp4)**
+**[▶️ Watch the complete GLAMAX application demo on LinkedIn](https://lnkd.in/p/gGX_Qi7i)**
 
-The video walkthrough showcases the application interface, input preparation, masked-person output, and generated virtual try-on result.
+The video walkthrough showcases the application interface, try-on inputs, masked-person output, and the final generated virtual try-on result. Open the LinkedIn post above to watch the full video.
 
 **Project portfolio by:** Deepanshu Garkoti  
 **Role:** Computer Vision Specialist — Perception & Processing Lead  
